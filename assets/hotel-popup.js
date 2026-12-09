@@ -20,7 +20,7 @@
         Hotels
       </h2>
       <p id="hotel-dialog-description" class="mt-4 text-sm sm:text-base leading-relaxed text-[#3D3937]">
-        Für die folgenden Hotels ist ein Zimmerkontingent reserviert. Bitte bucht euer Zimmer bis spätestens zum 1. März 2027.
+        Für die folgenden Hotels ist für euch ein Zimmerkontingent reserviert. Bitte bucht euer Zimmer bis spätestens zum 1. März 2027.
       </p>
       <section class="mt-5">
         <h3 class="font-serif-title text-lg font-semibold text-[#222222]">In der Nähe von uns</h3>
