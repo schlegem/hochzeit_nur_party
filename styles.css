@@ -195,6 +195,25 @@ html, body {
   color: var(--magenta);
 }
 
+.hotel-list a {
+  color: var(--magenta);
+  font-weight: 500;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+
+.hotel-list a:hover {
+  color: var(--magenta-bright);
+  text-decoration-thickness: 2px;
+}
+
+.hotel-list a:focus-visible {
+  border-radius: 2px;
+  outline: 2px solid var(--magenta);
+  outline-offset: 3px;
+}
+
 @media (max-width: 480px) {
   .info-dialog-content {
     padding: 1.5rem;
