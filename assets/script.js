@@ -530,17 +530,6 @@
           });
         }
 
-        const giftsDialog = document.getElementById('gifts-dialog');
-        const btnGifts = document.getElementById('btn-gifts');
-        const btnCloseGifts = document.getElementById('btn-close-gifts');
-        if (giftsDialog && btnGifts && btnCloseGifts) {
-          btnGifts.addEventListener('click', () => giftsDialog.showModal());
-          btnCloseGifts.addEventListener('click', () => giftsDialog.close());
-          giftsDialog.addEventListener('click', (event) => {
-            if (event.target === giftsDialog) giftsDialog.close();
-          });
-        }
-
         // Start animation loop
         requestAnimationFrame(animate);
       };

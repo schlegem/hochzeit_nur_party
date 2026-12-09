@@ -205,18 +205,6 @@
             <span>Hotels</span>
           </button>
 
-          <button
-            id="btn-gifts"
-            type="button"
-            class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full text-xs sm:text-sm font-medium tracking-wide text-[#FAF7F2] bg-[#222222] hover:bg-[#C91871] active:scale-[0.98] transition-all duration-300 shadow-sm hover:shadow-md cursor-pointer"
-            aria-haspopup="dialog"
-            aria-controls="gifts-dialog"
-          >
-            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <path d="M20 12v10H4V12m-2-5h20v5H2zm10 0v15M12 7H7.5a2.5 2.5 0 1 1 2.2-3.7L12 7Zm0 0h4.5a2.5 2.5 0 1 0-2.2-3.7L12 7Z" />
-            </svg>
-            <span>Geschenke</span>
-          </button>
         </div>
 
         <button
@@ -241,34 +229,6 @@
     </div>
   </main>
 
-  <dialog id="gifts-dialog" class="info-dialog" aria-labelledby="gifts-dialog-title" aria-describedby="gifts-dialog-description">
-    <div class="info-dialog-content">
-      <button
-        id="btn-close-gifts"
-        type="button"
-        class="info-dialog-close"
-        aria-label="Geschenke-Overlay schließen"
-      >
-        <span aria-hidden="true">&times;</span>
-      </button>
-      <h2 id="gifts-dialog-title" class="font-serif-title text-2xl sm:text-3xl text-[#222222]">
-        Geschenke
-      </h2>
-      <p id="gifts-dialog-description" class="mt-4 text-sm sm:text-base leading-relaxed text-[#3D3937]">
-        PlayStation 5
-      </p>
-      <p id="gifts-dialog-description" class="mt-4 text-sm sm:text-base leading-relaxed text-[#3D3937]">
-        GTA 5
-      </p>
-      <p id="gifts-dialog-description" class="mt-4 text-sm sm:text-base leading-relaxed text-[#3D3937]">
-        Ein Cockpit für einen Flugsimulator
-      </p>
-      <p id="gifts-dialog-description" class="mt-4 text-sm sm:text-base leading-relaxed text-[#3D3937]">
-        Wollt ihr uns eine Freude machen, dann lasst doch unser Sparschwein lachen.
-      </p>
-    </div>
-  </dialog>
-
   <!-- Subtle Inline Toast Notification (No alert() used) -->
   <div
     id="toast"
@@ -286,5 +246,6 @@
        ===================================================================== -->
   <script src="./assets/script.js"></script>
   <script src="./assets/hotel-popup.js"></script>
+  <script src="./assets/gifts-popup.js"></script>
 </body>
 </html>
