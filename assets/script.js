@@ -530,17 +530,6 @@
           });
         }
 
-        const hotelDialog = document.getElementById('hotel-dialog');
-        const btnHotels = document.getElementById('btn-hotels');
-        const btnCloseHotels = document.getElementById('btn-close-hotels');
-        if (hotelDialog && btnHotels && btnCloseHotels) {
-          btnHotels.addEventListener('click', () => hotelDialog.showModal());
-          btnCloseHotels.addEventListener('click', () => hotelDialog.close());
-          hotelDialog.addEventListener('click', (event) => {
-            if (event.target === hotelDialog) hotelDialog.close();
-          });
-        }
-
         const giftsDialog = document.getElementById('gifts-dialog');
         const btnGifts = document.getElementById('btn-gifts');
         const btnCloseGifts = document.getElementById('btn-close-gifts');
