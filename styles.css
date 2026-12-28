@@ -16,11 +16,59 @@
 html, body {
   margin: 0;
   padding: 0;
-  overflow-x: hidden;
   background-color: var(--paper-outer);
   color: var(--charcoal);
   font-family: 'Inter', sans-serif;
   -webkit-font-smoothing: antialiased;
+}
+
+body,
+main,
+dialog,
+footer,
+p,
+a,
+h1,
+h2,
+h3,
+li {
+  min-width: 0;
+}
+
+img,
+canvas {
+  max-width: 100%;
+}
+
+p,
+a,
+h1,
+h2,
+h3,
+li,
+button,
+footer {
+  overflow-wrap: anywhere;
+  word-break: normal;
+}
+
+a,
+.we-marry-title,
+.couple-title,
+.invitation-footer {
+  max-width: 100%;
+}
+
+.we-marry-title,
+.couple-title,
+.invitation-footer {
+  width: 100%;
+}
+
+.invitation-footer span {
+  min-width: 0;
+  flex: 1 1 0;
+  font-size: 0.875rem;
 }
 
 .page-backdrop {
@@ -125,8 +173,11 @@ html, body {
 
 
 .info-dialog {
-  width: min(90vw, 460px);
-  max-width: none;
+  width: min(calc(100% - 2rem), 460px);
+  max-width: calc(100vw - 2rem);
+  max-height: calc(100dvh - 2rem);
+  overflow-x: hidden;
+  overflow-y: auto;
   padding: 0;
   border: 1px solid rgba(200, 141, 127, 0.6);
   border-radius: 1rem;
@@ -203,7 +254,118 @@ html, body {
 }
 
 @media (max-width: 480px) {
+  .cotton-card {
+    min-height: 900px;
+    padding-right: 1.25rem;
+    padding-left: 1.25rem;
+    padding-top: 7.25rem;
+    padding-bottom: 4.5rem;
+  }
+
+  .we-marry-title,
+  .couple-title {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .save-the-date-title {
+    gap: 0.5rem;
+  }
+
+  .save-the-date-title p {
+    max-width: 13rem;
+    font-size: clamp(0.9rem, 4.5vw, 1.125rem);
+    line-height: 1.25;
+  }
+
+  .we-marry-title {
+    margin-bottom: 0.5rem;
+    font-size: clamp(2.5rem, 12vw, 3.125rem);
+  }
+
+  .couple-title {
+    margin-bottom: 1rem;
+    font-size: clamp(2.125rem, 10vw, 2.5rem);
+  }
+
+  .invitation-divider {
+    margin-bottom: 1rem;
+  }
+
+  .invitation-date {
+    margin-bottom: 1.25rem;
+  }
+
+  .invitation-actions {
+    margin-bottom: 1.25rem;
+  }
+
+  .invitation-footer {
+    align-items: flex-start;
+    font-size: 0.875rem;
+    line-height: 1.35;
+  }
+
+  .invitation-footer span {
+    min-width: 0;
+    flex: 1 1 0;
+  }
+
+  .invitation-footer img {
+    flex: 0 0 auto;
+  }
+
   .info-dialog-content {
-    padding: 1.5rem;
+    padding: 1.25rem;
+  }
+
+  .hotel-list {
+    padding-left: 1rem;
+  }
+}
+
+@media (max-width: 360px) {
+  body {
+    padding-right: 0.5rem;
+    padding-left: 0.5rem;
+  }
+
+  .cotton-card {
+    min-height: 920px;
+    padding-right: 1rem;
+    padding-left: 1rem;
+    padding-top: 6.25rem;
+    padding-bottom: 3rem;
+  }
+
+  .save-the-date-title p {
+    max-width: 11.5rem;
+  }
+
+  .we-marry-title {
+    font-size: clamp(2.25rem, 12vw, 2.75rem);
+  }
+
+  .couple-title {
+    font-size: clamp(1.875rem, 10vw, 2.25rem);
+  }
+
+  .invitation-footer {
+    gap: 0.5rem;
+    font-size: 0.8125rem;
+    line-height: 1.35;
+  }
+
+  .invitation-footer span {
+    font-size: 0.8125rem;
+  }
+
+  .info-dialog {
+    width: calc(100% - 1.5rem);
+    max-width: calc(100vw - 1.5rem);
+  }
+
+  .info-dialog-content {
+    padding: 1rem;
   }
 }
