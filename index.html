@@ -180,22 +180,13 @@
         </p>
       </div>
 
-      <!-- 5. Sleek Action Buttons: Save to Calendar (.ics) & Confetti Celebration -->
+      <!-- 5. Sleek Action Buttons: Hotels & Confetti Celebration -->
       <div class="fade-up delay-5 flex flex-col items-center gap-3 mb-8 sm:mb-10">
         <div class="flex flex-wrap items-center justify-center gap-3">
           <button
-            id="btn-save-calendar"
-            type="button"
-            class="group inline-flex items-center gap-2 px-5 py-2.5 rounded-full text-xs sm:text-sm font-medium tracking-wide text-[#FAF7F2] bg-[#222222] hover:bg-[#C91871] active:scale-[0.98] transition-all duration-300 shadow-sm hover:shadow-md cursor-pointer"
-          >
-            <img src="./assets/calendar.svg" class="w-4 h-4" alt="" aria-hidden="true" />
-            <span>Kalender</span>
-          </button>
-
-          <button
             id="btn-hotels"
             type="button"
-            class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full text-xs sm:text-sm font-medium tracking-wide text-[#FAF7F2] bg-[#222222] hover:bg-[#C91871] active:scale-[0.98] transition-all duration-300 shadow-sm hover:shadow-md cursor-pointer"
+            class="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-full text-xs sm:text-sm font-medium tracking-wide text-[#C91871] bg-[#FAF7F2]/90 border border-[#C88D7F]/70 hover:border-[#C91871] hover:bg-[#C91871]/5 active:scale-[0.98] transition-all duration-300 cursor-pointer"
             aria-haspopup="dialog"
             aria-controls="hotel-dialog"
           >
@@ -227,20 +218,9 @@
     </div>
   </main>
 
-  <!-- Subtle Inline Toast Notification (No alert() used) -->
-  <div
-    id="toast"
-    role="status"
-    aria-live="polite"
-    class="toast-enter fixed bottom-6 left-1/2 z-50 px-5 py-2.5 rounded-full bg-[#222222] text-[#FAF7F2] text-xs sm:text-sm tracking-wide shadow-lg border border-[#C88D7F]/40 flex items-center gap-2"
-  >
-    <span class="w-2 h-2 rounded-full bg-[#D61C7B]"></span>
-    <span id="toast-message">Kalendereintrag heruntergeladen</span>
-  </div>
-
   <!-- =====================================================================
        JavaScript: Procedural Faceted Disco Balls, Static Confetti,
-       .ics Calendar Generator & Interactive Confetti Burst
+       and Interactive Confetti Burst
        ===================================================================== -->
   <script src="./assets/script.js"></script>
   <script src="./assets/hotel-popup.js"></script>
