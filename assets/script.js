@@ -326,63 +326,7 @@
       }
 
       /* -------------------------------------------------------------------
-         5. Valid .ics Calendar File Generator & Download
-         ------------------------------------------------------------------- */
-      let toastTimer = null;
-      function showToast(message) {
-        const toast = document.getElementById('toast');
-        const msgEl = document.getElementById('toast-message');
-        if (!toast || !msgEl) return;
-        msgEl.textContent = message;
-        toast.classList.add('toast-visible');
-        clearTimeout(toastTimer);
-        toastTimer = setTimeout(() => {
-          toast.classList.remove('toast-visible');
-        }, 3200);
-      }
-
-      function downloadCalendarIcs() {
-        try {
-          const nowUtc = new Date().toISOString().replace(/[-:]/g, '').split('.')[0] + 'Z';
-          const icsContent = [
-            'BEGIN:VCALENDAR',
-            'VERSION:2.0',
-            'PRODID:-//Alex & Miki//Save the Date//DE',
-            'CALSCALE:GREGORIAN',
-            'METHOD:PUBLISH',
-            'BEGIN:VEVENT',
-            'UID:hochzeit-alex-miki-20270319@savethedate',
-            `DTSTAMP:${nowUtc}`,
-            'DTSTART;VALUE=DATE:20270319',
-            'DTEND;VALUE=DATE:20270320',
-            'SUMMARY:Hochzeit Alex & Miki',
-            'DESCRIPTION:Save the Date! Wir heiraten! Weitere Infos folgen.',
-            'LOCATION:München',
-            'STATUS:CONFIRMED',
-            'END:VEVENT',
-            'END:VCALENDAR'
-          ].join('\r\n');
-
-          const blob = new Blob([icsContent], { type: 'text/calendar;charset=utf-8' });
-          const url = URL.createObjectURL(blob);
-          const link = document.createElement('a');
-          link.href = url;
-          link.download = 'Save-the-Date-Alex-und-Miki.ics';
-          document.body.appendChild(link);
-          link.click();
-          document.body.removeChild(link);
-          setTimeout(() => URL.revokeObjectURL(url), 1000);
-
-          showToast('Termin „Hochzeit Alex & Miki“ wurde gespeichert!');
-          spawnConfettiBurst(window.innerWidth / 2, window.innerHeight * 0.65, 55);
-        } catch (err) {
-          console.error('ICS-Download fehlgeschlagen:', err);
-          showToast('Der Kalender-Download konnte nicht gestartet werden.');
-        }
-      }
-
-      /* -------------------------------------------------------------------
-         6. Interactive Celebratory Metallic Confetti Burst Engine
+         5. Interactive Celebratory Metallic Confetti Burst Engine
          ------------------------------------------------------------------- */
       const burstCanvas = document.getElementById('confetti-burst-canvas');
       const burstCtx = burstCanvas ? burstCanvas.getContext('2d') : null;
@@ -518,9 +462,6 @@
         initDiscoBall('disco-bottom-mid', 'roseGold', 505, 3);
 
         // Bind buttons
-        const btnCal = document.getElementById('btn-save-calendar');
-        if (btnCal) btnCal.addEventListener('click', downloadCalendarIcs);
-
         const btnConfetti = document.getElementById('btn-confetti');
         if (btnConfetti) {
           btnConfetti.addEventListener('click', (e) => {
